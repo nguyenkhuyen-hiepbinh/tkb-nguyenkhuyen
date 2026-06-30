@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hệ thống Thời khóa biểu — Nguyễn Khuyến</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img class="logo" src="/static/img/logo.png" onerror="this.style.display='none'" alt="">
+      <div class="brand-text">
+        <div class="school">Trường THCS &amp; THPT Nguyễn Khuyến</div>
+        <div class="title">Hệ thống Thời khóa biểu</div>
+      </div>
+    </div>
+    <div class="context-box">
+      <label>Năm học</label>
+      <div style="display:flex;gap:6px;">
+        <select id="selNamHoc" style="flex:1;"></select>
+        <button type="button" id="btnAddNamHoc" class="ghost" title="Thêm năm học mới" style="padding:7px 10px;border-color:rgba(255,255,255,.25);color:#e9ecf3;flex:0 0 auto;">+</button>
+      </div>
+      <label>Học kỳ / Đợt học</label>
+      <select id="selHocKy"></select>
+      <div class="effdate-pill" id="effDatePill"></div>
+    </div>
+    <nav id="navList"></nav>
+    <div class="sidebar-foot">Dữ liệu lưu trực tiếp trên server — mọi thay đổi có hiệu lực ngay.</div>
+  </aside>
+  <main>
+    <div class="topbar">
+      <div style="display:flex;align-items:baseline;gap:10px;">
+        <button id="menuBtn" aria-label="Mở menu" type="button">&#9776;<span class="menu-label">Menu</span></button>
+        <h1 id="pageTitle">Tổng quan</h1>
+      </div>
+      <div class="meta" id="topMeta"></div>
+    </div>
+    <div class="content" id="content"><div class="loading">Đang tải...</div></div>
+  </main>
+</div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
